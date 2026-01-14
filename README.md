@@ -5,7 +5,6 @@ Sou estudante de Tecnologia, com foco em desenvolvimento web e mobile.
 Tenho experiência prática com projetos utilizando
 React, React Native, Node.js e metodologias ágeis.
 
----
 
 ## 🚀 Tecnologias
 
