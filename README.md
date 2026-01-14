@@ -1,15 +1,15 @@
-# 👩‍💻 Ana Júlia Mathias
-### Desenvolvedora Full Stack | Front-end & Mobile
+# 👩‍💻 Ana Julia Mathias
+### Desenvolvedora de Sistemas
 
 Sou estudante de Tecnologia, com foco em desenvolvimento web e mobile.
-Tenho experiência prática com projetos acadêmicos e pessoais utilizando
+Tenho experiência prática com projetos utilizando
 React, React Native, Node.js e metodologias ágeis.
 
 ---
 
 ## 🚀 Tecnologias
 
-![My Skills](https://skillicons.dev/icons?i=react,node,ts,js,expo,postgres,mysql,git)
+![My Skills](https://skillicons.dev/icons?i=react,node,ts,js,expo,postgres,mysql)
 
 
 ## 📌 Projetos em Destaque
@@ -18,10 +18,3 @@ React, React Native, Node.js e metodologias ágeis.
 🔹 APIs RESTful
 
 👉 Mais detalhes nos repositórios abaixo ⬇️
-
----
-
-## 📫 Contato
-- LinkedIn: https://linkedin.com/in/seu-link
-- Email: seuemail@gmail.com
-
